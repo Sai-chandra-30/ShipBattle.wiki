@@ -2,7 +2,7 @@ Welcome to the ShipBattle wiki!
 
 **USE CASE DIAGRAM:**
 
-![Use case Diagram](<img width="585" height="400" alt="useCaseDiag" src="https://github.com/user-attachments/assets/cefdd42d-262f-418c-8ef0-f2463f5a535e" />)
+<img width="585" height="400" alt="useCaseDiag" src="https://github.com/user-attachments/assets/cefdd42d-262f-418c-8ef0-f2463f5a535e" />
 
 The use case diagram shows the main interaction flow of our game, **Ship Battle**. The primary actor in the system is the **Player**, whose main goal is to **play the game**. In order to do that, the player first completes the **Set Up Ships** use case, where ships are placed on the board before gameplay begins. This setup phase also includes **assigning power-ups to ships**, which adds strategy and prepares the player for the match.
 
