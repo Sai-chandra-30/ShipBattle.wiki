@@ -4,8 +4,17 @@ Welcome to the ShipBattle wiki!
 
 <img width="612" height="442" alt="wiki" src="https://github.com/user-attachments/assets/f46a3f0e-be55-4434-90d2-8e13d7a00a6a" />
 
-The use case diagram shows the basic flow of how a player interacts with Ship Battle. The main actor is the Player, whose overall goal is to play the game. Before the actual gameplay starts, the player has to complete the Set Up Ships use case by placing ships on the board. This part also includes assigning power-ups to ships, which adds more strategy and helps prepare the player before the match begins.
+### Actors
+- **Player**: the human user who sets up ships and plays the game.
+- **AI Player**: the computer opponent that takes its own turns during gameplay.
+- **Game Admin**: represents the game control side of the system that helps manage or start the game flow.
 
-Once setup is finished, the player moves into the Take Turn use case, which is the main part of the game. This includes both Player takes turn and AI takes turn, showing that the game goes back and forth between the player and the computer opponent. These included use cases help explain the turn-based structure of the game.
+### Use Cases
+- **Play Game**: the main overall goal of the system. This represents the full gameplay experience from setup to turn-based play.
+- **Set Up Ships**: the player places ships on the board before the match begins.
+- **Assign Power-Ups to Ships**: during setup, power-ups are attached to ships to add strategy and special abilities.
+- **Take Turn**: this represents the main turn-based loop of the game once setup is complete.
+- **Player Takes Turn**: the player performs an action during their turn, such as attacking or using an ability.
+- **AI Takes Turn**: the computer opponent performs its move during its turn.
 
-Overall, the diagram shows the core idea of Ship Battle: first the player sets up ships and abilities, and then the game continues through alternating turns until the match ends.
+Overall, the diagram shows the core structure of Ship Battle: the game starts, ships are set up, power-ups are assigned, and then the player and AI alternate turns until the match ends.
