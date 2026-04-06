@@ -18,3 +18,5 @@ Welcome to the ShipBattle wiki!
 - **AI Takes Turn**: the computer opponent performs its move during its turn.
 
 Overall, the diagram shows the core structure of Ship Battle: the game starts, ships are set up, power-ups are assigned, and then the player and AI alternate turns until the match ends.
+
+Challenges
