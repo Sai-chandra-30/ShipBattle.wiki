@@ -28,7 +28,7 @@ Some of the stuff we used to build this program is not in the standard Java libr
 ### Implementation summary
 
 Board.java: This provides the Board class, used for the player's board and the bot's board, and methods to add and remove ships and display information.  
-Cell.java:  
-Main.java:  
+Cell.java:  Holds information about Cells by including a Cell enum to represent cell states, as well as including GUI helper methods to give information to correctly render cells based on their state.
+Main.java:  Allows the user to start the game, then either pick areas to pick their ship, or randomizing the board
 RandomShip.java: This provides the makeShip() function used to generate a full board of randomly placed ships, and some helper methods.  
 ShipBattleGUI.java: This is the GUI for the game, which also includes the logic for pressing its buttons and dragging ships onto the board.  
