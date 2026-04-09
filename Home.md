@@ -21,6 +21,8 @@ Overall, the diagram shows the core structure of Ship Battle: the game starts, s
 
 ### Challenges
 
+Some of the stuff we used to build this program is not in the standard Java library, so we had to learn how to download new libraries. It is also some of our first times using GitHub ever, or managing our own GitHub project, so we had to take some time to learn how stuff worked and take extra care of not causing conflicts or overwriting each other's code.
+
 ### Update to Use Case diagram
 
 ### Implementation summary
