@@ -21,9 +21,10 @@ Overall, the diagram shows the core structure of Ship Battle: the game starts, s
 
 ### Challenges
 
-Some of the stuff we used to build this program is not in the standard Java library, so we had to learn how to download new libraries. It is also some of our first times using GitHub ever, or managing our own GitHub project, so we had to take some time to learn how stuff worked and take extra care of not causing conflicts or overwriting each other's code.
+Some of the stuff we used to build this program is not in the standard Java library, so we had to learn how to download new libraries. It is also some of our first times using GitHub ever, or managing our own GitHub project, so we had to take some time to learn how stuff worked and take extra care of not causing conflicts or overwriting each other's code. We have also never worked with JavaFX before so it's been a learning curve.
 
 ### Update to Use Case diagram
+Although we had some challanges trying to figure out how to implement certain sections of our planned story boards such as "how to implement a drag and drop for the ships" instead of having it as a click to place like we did in our initial code. we were eventually able to implement exactly as we planned the system design with the contribution of our members. We also did not have to make any changes to our use case diagram since we are on-track for the project as it was planned for now.
 
 ### Implementation summary
 
@@ -35,4 +36,4 @@ Main.java:  Allows the user to start the game, then either pick areas to pick th
 
 RandomShip.java: This provides the makeShip() function used to generate a full board of randomly placed ships, and some helper methods.  
 
-ShipBattleGUI.java: This is the GUI for the game, which also includes the logic for pressing its buttons and dragging ships onto the board.  
+ShipBattleGUI.java: This is the GUI for the game, which also includes the logic for pressing its buttons and dragging ships onto the board.
