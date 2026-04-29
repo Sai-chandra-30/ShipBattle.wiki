@@ -37,3 +37,28 @@ Main.java:  Allows the user to start the game, then either pick areas to pick th
 RandomShip.java: This provides the makeShip() function used to generate a full board of randomly placed ships, and some helper methods.  
 
 ShipBattleGUI.java: This is the GUI for the game, which also includes the logic for pressing its buttons and dragging ships onto the board.
+
+
+***
+Final sprint
+***
+
+### Change log
+
+
+
+### Technology used
+
+
+
+### Contributions and Design Decisions
+
+Work was initially distributed based on who made the storyboard for each sub-issue, and for things that were already completed we discussed what work can be re-distributed to make sure everyone gets as close to an equal amount of work as we can.
+
+Liam North: Started framework for powerups, implemented the Blackout, Rebuild, and Reposition powerups
+
+
+### Software Reuse
+
+
+
