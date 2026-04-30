@@ -57,6 +57,7 @@ Work was initially distributed based on who made the storyboard for each sub-iss
 
 Liam North: Started framework for powerups, implemented the Blackout, Rebuild, and Reposition powerups
 
+Connor Harrison: Made algorithm for ship randomization and the framework of implementing it in GUI, made non-GUI version of turn flow (not used in final product), implemented Carrier Ship and Shield Powerup
 
 ### Software Reuse
 
