@@ -61,5 +61,7 @@ Connor Harrison: Made algorithm for ship randomization and the framework of impl
 
 ### Software Reuse
 
+We did not directly reuse code from other authors.
+
 
 
