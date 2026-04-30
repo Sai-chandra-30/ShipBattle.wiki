@@ -59,6 +59,8 @@ Liam North: Made framework for powerups, implemented the Blackout, Rebuild, and 
 
 Connor Harrison: Made algorithm for ship randomization and the framework of implementing it in GUI, made non-GUI version of turn flow (not used in final product), implemented Carrier Ship Ability and Shield Powerup
 
+Sristhuthi Chakravarthy: Worked on the initial GUI implementation for Sprint 1. Implemented the Frigate ship ability and its related GUI components. Also worked on the Radar power-up, created the win/loss screen to display whether the player or bot won, and added a “Play Again” button that resets the game.
+
 ### Software Reuse
 
 We did not directly reuse code from other authors.
