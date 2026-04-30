@@ -44,11 +44,11 @@ Final sprint
 ***
 
 ### Change log
-
+Our architecture remained consistent, only adding new buttons for powerups, ship abilities, and playing again. Speaking of playing again, it was not originally highlighted in our requirements, but a week before the due date, we decided to add it to the requirements to make the experience for the player better. This allows for easier replayability, as the user will no longer have to close the window and reopen it to play again. We also decided to remove a powerup, communication disruption, which was supposed to prevent your opponent's abilities from being used next turn. However, because we did not have time to implement ability use and powerup use for the bot, this powerup would've been useless, therefore, it has been scrapped.
 
 
 ### Technology used
-
+For our language, we have used Java for all code in this project. There were plenty of libraries that we have implemented through Java, including JavaFX to handle GUI, the util library to get access to ArrayLists and Scanners, and the enum class to store cell states in a compact way. In terms of designing the architecture, we found draw.io to be an amazing tool for making the storyboards for each issue. 
 
 
 ### Contributions and Design Decisions
