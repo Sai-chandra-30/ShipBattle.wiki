@@ -55,7 +55,7 @@ For our language, we have used Java for all code in this project. There were ple
 
 Work was initially distributed based on who made the storyboard for each sub-issue, and for things that were already completed we discussed what work can be re-distributed to make sure everyone gets as close to an equal amount of work as we can.
 
-Liam North: Started framework for powerups, implemented the Blackout, Rebuild, and Reposition powerups
+Liam North: Made framework for powerups, implemented the Blackout, Rebuild, and Reposition powerups
 
 Connor Harrison: Made algorithm for ship randomization and the framework of implementing it in GUI, made non-GUI version of turn flow (not used in final product), implemented Carrier Ship Ability and Shield Powerup
 
