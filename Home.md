@@ -63,6 +63,8 @@ Sristhuthi Chakravarthy: Created and implemented on the initial GUI for Sprint 1
 
 Yasah Sai Chandra: Implemented the bot for the game and also implemented the drag and drop configuration. Implemented the submarine nuclear ability.
 
+Ray DeSoto: Made the original Cell and Board framework, which the game was built on. Worked on the power-up and ship ability ideas, implemented the Battleship and reinforcements features, which allow the battleship to continue shooting if the player hits an enemy ship. And reinforcements, which reset the abilities of the ships as long as they are still alive. 
+
 ### Software Reuse
 
 We did not directly reuse code from other authors.
