@@ -61,6 +61,8 @@ Connor Harrison: Made algorithm for ship randomization and the framework of impl
 
 Sristhuthi Chakravarthy: Worked on the initial GUI implementation for Sprint 1. Implemented the Frigate ship ability and its related GUI components. Also worked on the Radar power-up, created the win/loss screen to display whether the player or bot won, and added a “Play Again” button that resets the game.
 
+Yasah Sai Chandra: Implemented the bot for the game and also implemented the drag and drop configuration. Implemented the submarine nuclear ability.
+
 ### Software Reuse
 
 We did not directly reuse code from other authors.
